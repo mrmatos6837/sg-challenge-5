@@ -4,7 +4,7 @@
   "description": "",
   "devDependencies": {
     "jest": "^28.1.2",
-    "serverless-offline": "^8.8.0"
+    "serverless-offline": "^14.7.4"
   },
   "dependencies": {
     "dynamodb-toolbox": "^0.4.3"
